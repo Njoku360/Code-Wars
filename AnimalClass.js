@@ -23,3 +23,17 @@ class Dog extends Animal{
         console.log(`${this.name} barks`)
     }    
 }
+
+class Cat extends Animal{
+    constructor(name,breed){
+        super(name)
+        this._breed = breed
+    }
+    get breed(){d 
+        return this._breed
+    }
+    speak(){
+        super.speak()
+        console.log(`${this.name} meows`)
+    }    
+}
